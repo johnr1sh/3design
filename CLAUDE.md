@@ -101,7 +101,7 @@ chmod +x .claude/skills/my-skill/scripts/my_script.py
 ├── .claude-plugin/
 │   └── marketplace.json        # Public marketplace index
 ├── plugins/
-│   ├── individual/             # 22 installable single-skill plugins
+│   ├── individual/             # 23 installable single-skill plugins
 │   └── bundles/                # 5 installable multi-skill bundles
 ├── .factory/
 │   ├── skills/                 # Factory-compatible skill exports
@@ -128,21 +128,21 @@ chmod +x .claude/skills/my-skill/scripts/my_script.py
 
 ## Current Repository State
 
-**Skills**: 22/22 complete (100%) - All skills packaged and ready for distribution
+**Skills**: 23/23 complete (100%) - All skills packaged and ready for distribution
 
-**Plugins**: 27/27 complete (100%) - 22 individual + 5 bundles with commands and agents
+**Plugins**: 28/28 complete (100%) - 23 individual + 5 bundles with commands and agents
 
-**Marketplace**: 27 entries generated and validated in `.claude-plugin/marketplace.json`
+**Marketplace**: 28 entries generated and validated in `.claude-plugin/marketplace.json`
 
 **All Skills Complete**:
 - **Core 3D & Animation (5)**: threejs-webgl, gsap-scrolltrigger, react-three-fiber, motion-framer, babylonjs-engine
 - **Extended 3D & Scroll (6)**: aframe-webxr, lightweight-3d-effects, playcanvas-engine, pixijs-2d, locomotive-scroll, barba-js
 - **Animation & Components (5)**: react-spring-physics, animated-component-libraries, scroll-reveal-libraries, animejs, lottie-animations
 - **3D Authoring & Motion (4)**: blender-web-pipeline, spline-interactive, rive-interactive, substance-3d-texturing
-- **Meta-Skills (2)**: web3d-integration-patterns, modern-web-design
+- **Meta-Skills (3)**: web3d-integration-patterns, modern-web-design, intentional-design
 
 **All Plugins Complete**:
-- **Individual (22)**: Each with 1-3 slash commands + 1-2 specialized agents
+- **Individual (23)**: Each with 1-3 slash commands + 1-2 specialized agents
 - **Bundles (5)**: core-3d-animation, extended-3d-scroll, animation-components, authoring-motion, meta-skills
 
 Each skill directory contains SKILL.md, references/, scripts/, assets/, and a packaged .zip file.
@@ -746,7 +746,7 @@ ls -d .claude/skills/*/ | wc -l
 # Verify all skills have SKILL.md
 find .claude/skills -name "SKILL.md" -type f | wc -l
 
-# Verify all skills are packaged (should be 22, excluding skill-creator)
+# Verify all skills are packaged (should be 23, excluding skill-creator)
 find .claude/skills -name "*.zip" -type f | wc -l
 
 # Validate all skills at once
@@ -871,7 +871,7 @@ Before marking a skill complete, ensure:
 - All issues fixed: scripts now executable, template files removed
 
 **2025 Full Repository Completion**:
-- All 22 skills now complete with SKILL.md, references/, scripts/, and assets/
+- All 23 skills now complete with SKILL.md, references/, scripts/, and assets/
 - All skills validated and packaged as distributable .zip files
 - Repository ready for production use
 
