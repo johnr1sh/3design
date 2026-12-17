@@ -1,7 +1,7 @@
 {
   "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
   "name": "3design",
-  "description": "A focused collection of 3D, WebGL, animation, interaction, and modern web design plugins.",
+  "description": "A practical collection of 3D, WebGL, animation, interaction, intentional design, and modern web experience plugins.",
   "owner": {
     "name": "3Design",
     "url": "https://github.com/johnr1sh/3design"
@@ -367,6 +367,21 @@
         "integration",
         "design",
         "patterns"
+      ]
+    },
+    {
+      "name": "intentional-design",
+      "source": "./plugins/individual/intentional-design",
+      "description": "General-purpose design and implementation judgment for websites, applications, and interfaces. Use when planning, building, refining, or reviewing user-facing experiences. Prioritizes goal clarity, purposeful content, thoughtful alternatives to generic patterns, pixel-precise responsive layouts, working interactions, and mandatory validation.",
+      "displayName": "Intentional Design",
+      "category": "design",
+      "tags": [
+        "design",
+        "responsive",
+        "ux",
+        "quality",
+        "validation",
+        "interface"
       ]
     }
   ]
