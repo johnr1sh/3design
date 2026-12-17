@@ -2,6 +2,7 @@
   <img src="assets/3design-mark.svg" width="76" height="76" alt="3Design geometric mark" />
   <h1>3Design</h1>
   <p><strong>A practical toolkit for 3D, motion, and modern web experiences.</strong></p>
+  <p><a href="https://3design-eight.vercel.app">Visit the official 3Design website ↗</a></p>
   <p>23 source skills · 28 installable plugins · 5 curated bundles</p>
 </div>
 
