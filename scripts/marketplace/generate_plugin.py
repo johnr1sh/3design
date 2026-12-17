@@ -56,7 +56,8 @@ SKILL_CATEGORIES = {
 
     # Meta-Skills (2)
     "web3d-integration-patterns": {"category": "integration", "tags": ["integration", "patterns", "3d", "animation"]},
-    "modern-web-design": {"category": "design", "tags": ["design", "trends", "ux", "web"]},\n    "design-taste-frontend": {"category": "design", "tags": ["design", "frontend", "landing-pages", "websites", "copywriting", "responsive", "validation"]},
+    "modern-web-design": {"category": "design", "tags": ["design", "trends", "ux", "web"]},
+    "design-taste-frontend": {"category": "design", "tags": ["design", "frontend", "landing-pages", "websites", "copywriting", "responsive", "validation"]},
 }
 
 # Command templates for different skill types
@@ -579,7 +580,8 @@ This agent has access to:
             "blender-web-pipeline": "Blender Web Pipeline",
             "spline-interactive": "Spline",
             "rive-interactive": "Rive",
-            "substance-3d-texturing": "Substance 3D",\n            "design-taste-frontend": "Taste Frontend Design",
+            "substance-3d-texturing": "Substance 3D",
+            "design-taste-frontend": "Taste Frontend Design",
         }
 
         return special_cases.get(self.skill_name, self.skill_name.replace('-', ' ').title())
