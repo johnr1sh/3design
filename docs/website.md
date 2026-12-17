@@ -1,6 +1,6 @@
 # 3Design website
 
-The public-facing 3Design website is a static site served from the repository root.
+The public-facing 3Design website is a static site served from the repository root and deployed through the connected Vercel project.
 
 ## Files
 
