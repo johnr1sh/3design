@@ -88,6 +88,23 @@
       ]
     },
     {
+      "name": "design-taste-frontend",
+      "source": "./plugins/individual/design-taste-frontend",
+      "description": "Business-first website and landing-page design with screen planning, truthful copy, purposeful visuals, restrained motion, responsive systems, and validation.",
+      "displayName": "Taste Frontend Design",
+      "category": "design",
+      "tags": [
+        "design",
+        "frontend",
+        "landing-pages",
+        "websites",
+        "copywriting",
+        "responsive",
+        "visual-design",
+        "validation"
+      ]
+    },
+    {
       "name": "gsap-scrolltrigger",
       "source": "./plugins/individual/gsap-scrolltrigger",
       "description": "Comprehensive skill for GSAP (GreenSock Animation Platform) and ScrollTrigger plugin. Use this skill when creating web animations, scroll-driven experiences, timelines, tweens, scroll-triggered animations, pinning, scrubbing, parallax effects, or animating DOM elements, SVG, Canvas, WebGL, or Three.js. Triggers on tasks involving GSAP, ScrollTrigger, smooth animations, scroll effects, or animation sequencing.",
@@ -98,6 +115,21 @@
         "animation",
         "scroll",
         "scrolltrigger"
+      ]
+    },
+    {
+      "name": "intentional-design",
+      "source": "./plugins/individual/intentional-design",
+      "description": "General-purpose design and implementation judgment for websites, applications, and interfaces. Use when planning, building, refining, or reviewing user-facing experiences. Prioritizes goal clarity, purposeful content, thoughtful alternatives to generic patterns, pixel-precise responsive layouts, working interactions, and mandatory validation.",
+      "displayName": "Intentional Design",
+      "category": "design",
+      "tags": [
+        "design",
+        "responsive",
+        "ux",
+        "quality",
+        "validation",
+        "interface"
       ]
     },
     {
@@ -358,7 +390,7 @@
     {
       "name": "meta-skills",
       "source": "./plugins/bundles/meta-skills",
-      "description": "Integration patterns and modern web design guidelines for building cohesive 3D/animation experiences",
+      "description": "Integration architecture, intentional interface design, modern web design, and taste-led website direction.",
       "displayName": "Meta Skills",
       "category": "bundle",
       "tags": [
@@ -367,21 +399,6 @@
         "integration",
         "design",
         "patterns"
-      ]
-    },
-    {
-      "name": "intentional-design",
-      "source": "./plugins/individual/intentional-design",
-      "description": "General-purpose design and implementation judgment for websites, applications, and interfaces. Use when planning, building, refining, or reviewing user-facing experiences. Prioritizes goal clarity, purposeful content, thoughtful alternatives to generic patterns, pixel-precise responsive layouts, working interactions, and mandatory validation.",
-      "displayName": "Intentional Design",
-      "category": "design",
-      "tags": [
-        "design",
-        "responsive",
-        "ux",
-        "quality",
-        "validation",
-        "interface"
       ]
     }
   ]

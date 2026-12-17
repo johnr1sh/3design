@@ -1,0 +1,33 @@
+{
+  "name": "design-taste-frontend",
+  "displayName": "Taste Frontend Design",
+  "version": "1.0.0",
+  "description": "Business-first website and landing-page design with screen planning, truthful copy, purposeful visuals, restrained motion, responsive systems, and validation.",
+  "author": {
+    "name": "3Design",
+    "url": "https://github.com/johnr1sh/3design"
+  },
+  "repository": "https://github.com/johnr1sh/3design",
+  "homepage": "https://github.com/johnr1sh/3design/tree/main/plugins/individual/design-taste-frontend",
+  "keywords": [
+    "design",
+    "frontend",
+    "landing-pages",
+    "websites",
+    "copywriting",
+    "responsive",
+    "visual-design",
+    "validation"
+  ],
+  "metadata": {
+    "category": "design"
+  },
+  "skills": "./skills/",
+  "commands": [
+    "./commands/design_audit.md",
+    "./commands/page_plan.md"
+  ],
+  "agents": [
+    "./agents/design-taste-frontend-specialist.md"
+  ]
+}
