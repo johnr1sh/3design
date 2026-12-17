@@ -1,0 +1,29 @@
+{
+  "name": "motion-framer",
+  "displayName": "Framer Motion",
+  "version": "1.0.0",
+  "description": "Modern animation library for React and JavaScript. Create smooth, production-ready animations with motion components, variants, gestures (hover/tap/drag), layout animations, AnimatePresence exit animations, spring physics, and scroll-based effects. Use when building interactive UI components, micro-interactions, page transitions, or complex animation sequences.",
+  "author": {
+    "name": "3Design",
+    "url": "https://github.com/johnr1sh/3design"
+  },
+  "repository": "https://github.com/johnr1sh/3design",
+  "homepage": "https://github.com/johnr1sh/3design/tree/main/plugins/individual/motion-framer",
+  "keywords": [
+    "motion",
+    "framer-motion",
+    "react",
+    "animation"
+  ],
+  "metadata": {
+    "category": "animation"
+  },
+  "skills": "./skills/",
+  "commands": [
+    "./commands/animation_generator.md",
+    "./commands/variant_builder.md"
+  ],
+  "agents": [
+    "./agents/motion-framer-choreographer.md"
+  ]
+}

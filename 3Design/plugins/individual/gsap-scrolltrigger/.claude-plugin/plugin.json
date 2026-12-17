@@ -1,0 +1,29 @@
+{
+  "name": "gsap-scrolltrigger",
+  "displayName": "GSAP ScrollTrigger",
+  "version": "1.0.0",
+  "description": "Comprehensive skill for GSAP (GreenSock Animation Platform) and ScrollTrigger plugin. Use this skill when creating web animations, scroll-driven experiences, timelines, tweens, scroll-triggered animations, pinning, scrubbing, parallax effects, or animating DOM elements, SVG, Canvas, WebGL, or Three.js. Triggers on tasks involving GSAP, ScrollTrigger, smooth animations, scroll effects, or animation sequencing.",
+  "author": {
+    "name": "3Design",
+    "url": "https://github.com/johnr1sh/3design"
+  },
+  "repository": "https://github.com/johnr1sh/3design",
+  "homepage": "https://github.com/johnr1sh/3design/tree/main/plugins/individual/gsap-scrolltrigger",
+  "keywords": [
+    "gsap",
+    "animation",
+    "scroll",
+    "scrolltrigger"
+  ],
+  "metadata": {
+    "category": "animation"
+  },
+  "skills": "./skills/",
+  "commands": [
+    "./commands/generate_animation.md",
+    "./commands/timeline_builder.md"
+  ],
+  "agents": [
+    "./agents/gsap-scrolltrigger-choreographer.md"
+  ]
+}

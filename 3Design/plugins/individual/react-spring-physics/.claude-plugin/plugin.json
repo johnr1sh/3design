@@ -1,0 +1,29 @@
+{
+  "name": "react-spring-physics",
+  "displayName": "React Spring",
+  "version": "1.0.0",
+  "description": "Physics-based animation library combining React Spring (spring dynamics, gesture integration, 60fps animations) and Popmotion (low-level composable animation utilities, reactive streams). Use when building fluid, natural-feeling UI animations, gesture-driven interfaces, physics simulations, or spring-loaded interactions. Triggers on tasks involving React Spring hooks, spring physics, inertia scrolling, physics-based motion, animation composition, or natural UI movements. Alternative physics approach to motion-framer for more physically accurate animations.",
+  "author": {
+    "name": "3Design",
+    "url": "https://github.com/johnr1sh/3design"
+  },
+  "repository": "https://github.com/johnr1sh/3design",
+  "homepage": "https://github.com/johnr1sh/3design/tree/main/plugins/individual/react-spring-physics",
+  "keywords": [
+    "react-spring",
+    "physics",
+    "animation",
+    "spring"
+  ],
+  "metadata": {
+    "category": "animation"
+  },
+  "skills": "./skills/",
+  "commands": [
+    "./commands/physics_calculator.md",
+    "./commands/spring_generator.md"
+  ],
+  "agents": [
+    "./agents/react-spring-physics-choreographer.md"
+  ]
+}

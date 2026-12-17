@@ -1,0 +1,49 @@
+{
+  "name": "core-3d-animation",
+  "displayName": "Core 3D & Animation",
+  "version": "1.0.0",
+  "description": "Complete core 3D and animation stack with Three.js, GSAP, React Three Fiber, Framer Motion, and Babylon.js",
+  "author": {
+    "name": "3Design",
+    "url": "https://github.com/johnr1sh/3design"
+  },
+  "repository": "https://github.com/johnr1sh/3design",
+  "homepage": "https://github.com/johnr1sh/3design/tree/main/plugins/bundles/core-3d-animation",
+  "keywords": [
+    "bundle",
+    "3d",
+    "animation",
+    "core",
+    "complete-stack"
+  ],
+  "metadata": {
+    "category": "bundle",
+    "includes": [
+      "threejs-webgl",
+      "gsap-scrolltrigger",
+      "react-three-fiber",
+      "motion-framer",
+      "babylonjs-engine"
+    ]
+  },
+  "skills": "./skills/",
+  "commands": [
+    "./commands/babylonjs-engine-mesh_builder.md",
+    "./commands/babylonjs-engine-scene_generator.md",
+    "./commands/gsap-scrolltrigger-generate_animation.md",
+    "./commands/gsap-scrolltrigger-timeline_builder.md",
+    "./commands/motion-framer-animation_generator.md",
+    "./commands/motion-framer-variant_builder.md",
+    "./commands/react-three-fiber-component_generator.md",
+    "./commands/react-three-fiber-scene_setup.md",
+    "./commands/threejs-webgl-setup_scene.md"
+  ],
+  "agents": [
+    "./agents/babylonjs-engine-architect.md",
+    "./agents/core-3d-animation-integration.md",
+    "./agents/gsap-scrolltrigger-choreographer.md",
+    "./agents/motion-framer-choreographer.md",
+    "./agents/react-three-fiber-architect.md",
+    "./agents/threejs-webgl-architect.md"
+  ]
+}

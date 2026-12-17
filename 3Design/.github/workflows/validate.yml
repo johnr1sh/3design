@@ -1,0 +1,32 @@
+name: Validate 3Design
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v7
+
+      - name: Set up Python
+        uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+
+      - name: Validate marketplace and plugin packages
+        run: python scripts/marketplace/validate_marketplace.py
+
+      - name: Validate source skills
+        shell: bash
+        run: |
+          set -euo pipefail
+          for skill in .claude/skills/*/; do
+            python .claude/skills/skill-creator/scripts/quick_validate.py "$skill"
+          done

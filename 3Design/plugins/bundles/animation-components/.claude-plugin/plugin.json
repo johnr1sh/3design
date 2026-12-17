@@ -1,0 +1,50 @@
+{
+  "name": "animation-components",
+  "displayName": "Animation & Components",
+  "version": "1.0.0",
+  "description": "Comprehensive animation and component libraries with React Spring, Magic UI, React Bits, AOS, Anime.js, and Lottie",
+  "author": {
+    "name": "3Design",
+    "url": "https://github.com/johnr1sh/3design"
+  },
+  "repository": "https://github.com/johnr1sh/3design",
+  "homepage": "https://github.com/johnr1sh/3design/tree/main/plugins/bundles/animation-components",
+  "keywords": [
+    "bundle",
+    "animation",
+    "components",
+    "ui",
+    "motion"
+  ],
+  "metadata": {
+    "category": "bundle",
+    "includes": [
+      "react-spring-physics",
+      "animated-component-libraries",
+      "scroll-reveal-libraries",
+      "animejs",
+      "lottie-animations"
+    ]
+  },
+  "skills": "./skills/",
+  "commands": [
+    "./commands/animated-component-libraries-component_importer.md",
+    "./commands/animated-component-libraries-props_generator.md",
+    "./commands/animejs-animation_generator.md",
+    "./commands/animejs-timeline_builder.md",
+    "./commands/lottie-animations-generate_lottie_component.md",
+    "./commands/lottie-animations-optimize_lottie.md",
+    "./commands/react-spring-physics-physics_calculator.md",
+    "./commands/react-spring-physics-spring_generator.md",
+    "./commands/scroll-reveal-libraries-aos_generator.md",
+    "./commands/scroll-reveal-libraries-config_builder.md"
+  ],
+  "agents": [
+    "./agents/animated-component-libraries-specialist.md",
+    "./agents/animation-components-integration.md",
+    "./agents/animejs-choreographer.md",
+    "./agents/lottie-animations-choreographer.md",
+    "./agents/react-spring-physics-choreographer.md",
+    "./agents/scroll-reveal-libraries-specialist.md"
+  ]
+}
