@@ -15,8 +15,8 @@ The catalogue content is maintained in \`app.js\`. Keep skill names, install slu
 
 Open \`index.html\` in a browser. The catalogue, filters, mobile navigation, and command-copy controls use native browser APIs. The Three.js hero is progressive enhancement and loads from jsDelivr; the rest of the site remains usable when that module is unavailable.
 
-## GitHub Pages
+## Deployment
 
-The \`.github/workflows/deploy-pages.yml\` workflow publishes only the website files when they change on \`main\`. The workflow attempts to enable Pages automatically. If the repository token cannot enable it, open **Settings → Pages** and select **GitHub Actions** as the build and deployment source. A successful run publishes the site at the repository's GitHub Pages URL.
+The repository is connected to the Vercel project `3design`. Pushes to `main` trigger a production deployment automatically. The live site is [3design-eight.vercel.app](https://3design-eight.vercel.app).
 
-The workflow deliberately excludes plugin packages, source archives, and internal development files from the published artifact.
+Vercel serves the root `index.html` as a static site. No build step or runtime framework is required.
