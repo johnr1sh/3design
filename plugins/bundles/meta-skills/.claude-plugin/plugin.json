@@ -2,7 +2,7 @@
   "name": "meta-skills",
   "displayName": "Meta Skills",
   "version": "1.0.0",
-  "description": "Integration patterns and modern web design guidelines for building cohesive 3D/animation experiences",
+  "description": "Cross-library architecture, intentional design judgment, responsive interface quality, and modern web design.",
   "author": {
     "name": "3Design",
     "url": "https://github.com/johnr1sh/3design"
@@ -14,13 +14,15 @@
     "meta",
     "integration",
     "design",
-    "patterns"
+    "patterns",
+    "responsive"
   ],
   "metadata": {
     "category": "bundle",
     "includes": [
       "web3d-integration-patterns",
-      "modern-web-design"
+      "modern-web-design",
+      "intentional-design"
     ]
   },
   "skills": "./skills/",
@@ -33,6 +35,7 @@
   "agents": [
     "./agents/meta-skills-integration.md",
     "./agents/modern-web-design-specialist.md",
-    "./agents/web3d-integration-patterns-specialist.md"
+    "./agents/web3d-integration-patterns-specialist.md",
+    "./agents/intentional-design-reviewer.md"
   ]
 }
