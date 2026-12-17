@@ -23,6 +23,9 @@ jobs:
       - name: Validate marketplace and plugin packages
         run: python scripts/marketplace/validate_marketplace.py
 
+      - name: Check website JavaScript syntax
+        run: node --check app.js
+
       - name: Validate source skills
         shell: bash
         run: |
