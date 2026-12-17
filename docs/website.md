@@ -17,6 +17,6 @@ Open \`index.html\` in a browser. The catalogue, filters, mobile navigation, and
 
 ## GitHub Pages
 
-The \`.github/workflows/deploy-pages.yml\` workflow publishes only the website files when they change on \`main\`. To activate it for this repository, open **Settings → Pages** and select **GitHub Actions** as the build and deployment source. The first workflow run will then publish the site at the repository's GitHub Pages URL.
+The \`.github/workflows/deploy-pages.yml\` workflow publishes only the website files when they change on \`main\`. The workflow attempts to enable Pages automatically. If the repository token cannot enable it, open **Settings → Pages** and select **GitHub Actions** as the build and deployment source. A successful run publishes the site at the repository's GitHub Pages URL.
 
 The workflow deliberately excludes plugin packages, source archives, and internal development files from the published artifact.
