@@ -7,7 +7,7 @@ Use this workflow when adding or updating a skill, plugin, or bundle.
 - Python 3.10 or newer for the repository scripts.
 - Claude Code CLI for end-to-end marketplace validation and installation tests.
 
-The generation and validation scripts use the Python standard library.
+The marketplace generation and validation scripts use the Python standard library. The public website is a framework-free static site; its JavaScript syntax is checked in CI.
 
 ## Update a skill
 
@@ -38,7 +38,7 @@ done
 python scripts/marketplace/validate_marketplace.py
 ```
 
-`skill-creator` is included in the source validation loop. It is a maintenance utility, not one of the 22 distributable skills.
+`skill-creator` is included in the source validation loop. It is a maintenance utility, not one of the 23 distributable skills.
 
 ## Validate Claude Code plugin manifests
 
