@@ -9,7 +9,8 @@
 | `.claude/skills/` | Canonical skill sources and downloadable `.zip` skill packages. | Edit source skill folders here. |
 | `plugins/individual/` | Installable plugins, one per skill. Includes each skill plus commands and agents. | Regenerate from the source skill after changes. |
 | `plugins/bundles/` | Multi-skill plugin packages with aggregated commands and agents. | Regenerate after changing any included skill or individual plugin. |
-| `.claude-plugin/marketplace.json` | Public index of the 27 plugins and their relative source paths. | Generate with the marketplace script; review before committing. |
+| `.claude-plugin/marketplace.json` | Public index of the 28 plugins and their relative source paths. | Generate with the marketplace script; review before committing. |
+| `index.html`, `styles.css`, `app.js` | Public-facing static website for the 3Design collection. | Keep catalogue data aligned with the marketplace manifest. |
 | `.factory/skills/` | Factory-compatible skill copies. | Treat as platform export, not canonical source. |
 | `.factory/droids/` | Factory specialist-agent definitions. | Maintain for the Factory export. |
 | `scripts/marketplace/` | Plugin generation, manifest repair, and validation utilities. | Keep paths aligned with the repository layout. |
@@ -59,4 +60,4 @@ The marketplace manifest is stored at `.claude-plugin/marketplace.json`, but eac
 
 ## Counts
 
-The current distribution contains 22 individual plugins, 5 bundles, and 22 source skill packages. The `skill-creator` directory is a development utility and is not distributed as a plugin.
+The current distribution contains 23 individual plugins, 5 bundles, and 23 source skill packages. The `skill-creator` directory is a development utility and is not distributed as a plugin.
