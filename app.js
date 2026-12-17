@@ -50,15 +50,15 @@
   function skillCard(skill, index) {
     const source = "https://github.com/johnr1sh/3design/blob/main/.claude/skills/" + skill.slug + "/SKILL.md";
     const command = "/plugin install " + skill.slug + "@3design";
-    return \`<article class="skill-card" data-reveal>
-      <div class="skill-card-top"><span>\${escapeHtml(skill.label)}</span><span class="skill-number">\${String(index + 1).padStart(2,"0")}</span></div>
-      <h3>\${escapeHtml(skill.name)}</h3>
-      <p>\${escapeHtml(skill.desc)}</p>
+    return `<article class="skill-card" data-reveal>
+      <div class="skill-card-top"><span>${escapeHtml(skill.label)}</span><span class="skill-number">${String(index + 1).padStart(2,"0")}</span></div>
+      <h3>${escapeHtml(skill.name)}</h3>
+      <p>${escapeHtml(skill.desc)}</p>
       <div class="skill-card-bottom">
-        <a class="skill-source" href="\${source}" target="_blank" rel="noreferrer">Read skill <span aria-hidden="true">↗</span></a>
-        <button class="skill-install" type="button" data-copy="\${command}" aria-label="Copy install command for \${escapeHtml(skill.name)}">+ Install</button>
+        <a class="skill-source" href="${source}" target="_blank" rel="noreferrer">Read skill <span aria-hidden="true">↗</span></a>
+        <button class="skill-install" type="button" data-copy="${command}" aria-label="Copy install command for ${escapeHtml(skill.name)}">+ Install</button>
       </div>
-    </article>\`;
+    </article>`;
   }
 
   function renderSkills() {
@@ -78,16 +78,16 @@
   function renderBundles() {
     bundleGrid.innerHTML = bundles.map((bundle, index) => {
       const command = "/plugin install " + bundle.slug + "@3design";
-      return \`<article class="bundle-card" data-reveal>
-        <div class="bundle-card-head"><span>\${bundle.count}</span><span>\${String(index + 1).padStart(2,"0")}</span></div>
-        <h3>\${escapeHtml(bundle.name)}</h3>
-        <p>\${escapeHtml(bundle.desc)}</p>
-        <div class="bundle-skills">\${bundle.items.map(item => \`<span>\${escapeHtml(item)}</span>\`).join("")}</div>
+      return `<article class="bundle-card" data-reveal>
+        <div class="bundle-card-head"><span>${bundle.count}</span><span>${String(index + 1).padStart(2,"0")}</span></div>
+        <h3>${escapeHtml(bundle.name)}</h3>
+        <p>${escapeHtml(bundle.desc)}</p>
+        <div class="bundle-skills">${bundle.items.map(item => `<span>${escapeHtml(item)}</span>`).join("")}</div>
         <div class="bundle-card-bottom">
-          <small>One install · \${bundle.items.length} skills</small>
-          <button class="bundle-install" type="button" data-copy="\${command}">Copy install command ↗</button>
+          <small>One install · ${bundle.items.length} skills</small>
+          <button class="bundle-install" type="button" data-copy="${command}">Copy install command ↗</button>
         </div>
-      </article>\`;
+      </article>`;
     }).join("");
     observeReveals(bundleGrid);
   }
