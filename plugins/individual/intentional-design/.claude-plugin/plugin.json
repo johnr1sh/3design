@@ -1,0 +1,28 @@
+{
+  "name": "intentional-design",
+  "displayName": "Intentional Design",
+  "version": "1.0.0",
+  "description": "Goal-driven design and implementation judgment for websites, applications, and interfaces. Removes unnecessary UI, avoids generic patterns, prioritizes pixel-precise responsive execution, working interactions, and mandatory validation.",
+  "author": {
+    "name": "3Design",
+    "url": "https://github.com/johnr1sh/3design"
+  },
+  "repository": "https://github.com/johnr1sh/3design",
+  "homepage": "https://github.com/johnr1sh/3design/tree/main/plugins/individual/intentional-design",
+  "keywords": [
+    "design",
+    "responsive",
+    "ux",
+    "quality",
+    "validation",
+    "interface"
+  ],
+  "metadata": {
+    "category": "design"
+  },
+  "skills": "./skills/",
+  "commands": [],
+  "agents": [
+    "./agents/intentional-design-reviewer.md"
+  ]
+}
