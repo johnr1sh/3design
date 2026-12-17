@@ -21,7 +21,9 @@
     "category": "design"
   },
   "skills": "./skills/",
-  "commands": [],
+  "commands": [
+    "./commands/design_review.md"
+  ],
   "agents": [
     "./agents/intentional-design-reviewer.md"
   ]
