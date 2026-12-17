@@ -93,10 +93,10 @@ class MarketplaceValidator:
                 self.warnings.append(f"Plugin '{name}' is stored outside the standard plugin folders")
 
         self.plugin_count = len(seen)
-        if self.plugin_count != 27:
-            self.errors.append(f"Expected 27 marketplace entries (22 individual + 5 bundles), found {self.plugin_count}")
-        if self.individual_count != 22:
-            self.errors.append(f"Expected 22 individual plugins, found {self.individual_count}")
+        if self.plugin_count != 28:
+            self.errors.append(f"Expected 28 marketplace entries (23 individual + 5 bundles), found {self.plugin_count}")
+        if self.individual_count != 23:
+            self.errors.append(f"Expected 23 individual plugins, found {self.individual_count}")
         if self.bundle_count != 5:
             self.errors.append(f"Expected 5 bundles, found {self.bundle_count}")
 
@@ -239,10 +239,10 @@ class MarketplaceValidator:
         source_skills = [path for path in source_dir.iterdir() if path.is_dir() and (path / "SKILL.md").is_file()]
         distributable = [path for path in source_skills if path.name != "skill-creator"]
         self.archive_count = len(list(source_dir.glob("*.zip")))
-        if len(distributable) != 22:
-            self.errors.append(f"Expected 22 distributable source skills, found {len(distributable)}")
-        if self.archive_count != 22:
-            self.errors.append(f"Expected 22 packaged skill archives, found {self.archive_count}")
+        if len(distributable) != 23:
+            self.errors.append(f"Expected 23 distributable source skills, found {len(distributable)}")
+        if self.archive_count != 23:
+            self.errors.append(f"Expected 23 packaged skill archives, found {self.archive_count}")
 
         for skill_dir in source_skills:
             if not (skill_dir / "SKILL.md").is_file():
