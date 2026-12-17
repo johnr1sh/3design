@@ -2,7 +2,7 @@
   <img src="assets/3design-mark.svg" width="76" height="76" alt="3Design geometric mark" />
   <h1>3Design</h1>
   <p><strong>A practical toolkit for 3D, motion, and modern web experiences.</strong></p>
-  <p>22 source skills · 27 installable plugins · 5 curated bundles</p>
+  <p>23 source skills · 28 installable plugins · 5 curated bundles</p>
 </div>
 
 ---
@@ -34,7 +34,7 @@ Browse the full list in the [plugin catalog](MARKETPLACE.md). For local developm
 | **Extended 3D & scroll** | WebXR, game engines, 2D graphics, smooth scrolling, and transitions | `aframe-webxr` · `lightweight-3d-effects` · `playcanvas-engine` · `pixijs-2d` · `locomotive-scroll` · `barba-js` | `extended-3d-scroll` |
 | **Animation & components** | Spring motion, UI components, scroll reveals, Anime.js, and Lottie | `react-spring-physics` · `animated-component-libraries` · `scroll-reveal-libraries` · `animejs` · `lottie-animations` | `animation-components` |
 | **3D authoring & motion** | Blender, Spline, Rive, and Substance 3D workflows | `blender-web-pipeline` · `spline-interactive` · `rive-interactive` · `substance-3d-texturing` | `authoring-motion` |
-| **Foundations & design** | Cross-library architecture and modern interface design | `web3d-integration-patterns` · `modern-web-design` | `meta-skills` |
+| **Foundations & design** | Cross-library architecture, intentional design judgment, and modern interface design | `web3d-integration-patterns` · `modern-web-design` · `intentional-design` | `meta-skills` |
 
 ## What a plugin includes
 
@@ -47,7 +47,7 @@ Plugin commands use Claude Code's namespaced format. For example, `threejs-webgl
 ```text
 .claude/skills/       Source skills and individual .zip exports
 plugins/              Installable marketplace plugins
-  individual/         22 focused plugins
+  individual/         23 focused plugins
   bundles/            5 multi-skill bundles
 .factory/             Factory skills and specialist droids
 scripts/marketplace/  Generation and validation tools
