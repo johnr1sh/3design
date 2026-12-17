@@ -390,7 +390,7 @@
     {
       "name": "meta-skills",
       "source": "./plugins/bundles/meta-skills",
-      "description": "Integration patterns and modern web design guidelines for building cohesive 3D/animation experiences",
+      "description": "Integration architecture, intentional interface design, modern web design, and taste-led website direction.",
       "displayName": "Meta Skills",
       "category": "bundle",
       "tags": [
