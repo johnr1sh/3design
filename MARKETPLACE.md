@@ -67,7 +67,8 @@ The marketplace name is `3design`. After installing, Claude Code keeps the plugi
 |---|---|
 | `web3d-integration-patterns` | Architecture patterns for combining 3D and animation libraries. |
 | `modern-web-design` | Interface patterns, responsive design, accessibility, and visual systems. |
-| `intentional-design` | Goal-driven design decisions, purposeful UI, pixel-aware responsive execution, functional interactions, and validation. |\n| `design-taste-frontend` | Business-first website direction, screen planning, truthful copy, visual proof, restrained motion, and launch validation. |
+| `intentional-design` | Goal-driven design decisions, purposeful UI, pixel-aware responsive execution, functional interactions, and validation. |
+| `design-taste-frontend` | Business-first website direction, screen planning, truthful copy, visual proof, restrained motion, and launch validation. |
 
 ## Bundles
 

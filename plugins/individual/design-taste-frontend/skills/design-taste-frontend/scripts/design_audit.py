@@ -202,7 +202,7 @@ class Auditor:
                 self.issue("Button %d has no accessible name." % index)
 
         css_parts = [match.group(1) for match in re.finditer(
-            r"<style\\b[^>]*>(.*?)</style\\s*>", html, re.I | re.S
+            r"<style\b[^>]*>(.*?)</style\s*>", html, re.I | re.S
         )]
         for raw_path in page.stylesheets:
             if raw_path.startswith(("http://", "https://", "//", "data:")):
@@ -216,22 +216,22 @@ class Auditor:
             else:
                 self.warning("Stylesheet not found: %s" % css_path)
 
-        css = "\\n".join(css_parts)
-        if re.search(r"@media\\s*[^{}]*", css, re.I):
+        css = "\n".join(css_parts)
+        if re.search(r"@media\s*[^{}]*", css, re.I):
             self.passed("Responsive media queries are present.")
-        elif re.search(r"clamp\\(|min\\(|max\\(", css, re.I):
+        elif re.search(r"clamp\(|min\(|max\(", css, re.I):
             self.passed("Fluid CSS sizing is present.")
         else:
             self.warning("No media query or fluid sizing pattern was found in the inspected CSS.")
 
-        if re.search(r"animation\\s*:|transition\\s*:", css, re.I):
+        if re.search(r"animation\s*:|transition\s*:", css, re.I):
             if not re.search(r"prefers-reduced-motion", css, re.I):
                 self.warning("Motion styles exist but no prefers-reduced-motion rule was found.")
             else:
                 self.passed("Reduced-motion handling is present.")
-        if re.search(r"(?:width|min-width)\\s*:\\s*100vw", css, re.I):
+        if re.search(r"(?:width|min-width)\s*:\s*100vw", css, re.I):
             self.warning("A 100vw width may create horizontal overflow when scrollbars are present.")
-        if len(re.findall(r"\\bstyle\\s*=", html, re.I)) > 15:
+        if len(re.findall(r"\bstyle\s*=", html, re.I)) > 15:
             self.warning("Many inline style attributes are present; move repeated styling into CSS.")
         if re.search(r"(?:lorem ipsum|your logo|sample text|coming soon|replace this)", html, re.I):
             self.warning("Placeholder copy or template residue appears in the HTML.")
@@ -288,7 +288,7 @@ def format_report(result: dict[str, Any]) -> str:
         lines.extend("- %s" % item for item in (result[key] or ["None"]))
         lines.append("")
     lines.append("A static audit is not a browser, screen-reader, or performance test.")
-    return "\\n".join(lines)
+    return "\n".join(lines)
 
 
 def main() -> int:
@@ -308,7 +308,7 @@ def main() -> int:
     result = Auditor(html_path, css_paths).run()
     output = json.dumps(result, indent=2) if args.json else format_report(result)
     if args.report:
-        Path(args.report).expanduser().resolve().write_text(output + "\\n", encoding="utf-8")
+        Path(args.report).expanduser().resolve().write_text(output + "\n", encoding="utf-8")
     print(output)
     return 1 if args.strict and result["summary"]["issues"] else 0
 

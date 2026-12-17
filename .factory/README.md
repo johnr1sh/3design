@@ -72,7 +72,8 @@ Or let the parent droid delegate automatically when it recognizes specialized ne
   Scroll-triggered entrance animations with vanilla JS, React, Vue implementations.
 
 - **modern-web-design** - Design patterns | Tools: Research | ~390 lines
-- **intentional-design** - Goal-driven interface decisions, responsive precision, interaction quality, and validation | Tools: Research  \n- **design-taste-frontend** - Business-first landing pages, truthful copy, visual direction, and finish-gate validation | Tools: Code Gen + Research  
+- **intentional-design** - Goal-driven interface decisions, responsive precision, interaction quality, and validation | Tools: Research  
+- **design-taste-frontend** - Business-first landing pages, truthful copy, visual direction, and finish-gate validation | Tools: Code Gen + Research  
   CSS patterns for glassmorphism, neumorphism, dark mode, responsive layouts.
 
 ### 3D Authoring Specialists (4 droids)

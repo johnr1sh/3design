@@ -25,7 +25,8 @@
     {name:"Substance 3D",slug:"substance-3d-texturing",group:"authoring",label:"3D authoring",desc:"Create production-ready PBR materials and optimize textures for real-time 3D.",tags:"substance painter pbr materials texturing"},
     {name:"Modern Web Design",slug:"modern-web-design",group:"foundation",label:"Foundations",desc:"Make informed decisions about interface systems, accessibility, performance, and visual patterns.",tags:"design ui ux accessibility performance"},
     {name:"Web3D Integration Patterns",slug:"web3d-integration-patterns",group:"foundation",label:"Foundations",desc:"Connect 3D engines and motion systems with sound architecture and performance trade-offs.",tags:"web3d integration architecture three gsap"},
-    {name:"Intentional Design",slug:"intentional-design",group:"foundation",label:"Foundations",desc:"Keep every design and implementation decision tied to the goal, then verify the result.",tags:"intentional design ux responsive validation quality"},\n    {name:"Taste Frontend Design",slug:"design-taste-frontend",group:"foundation",label:"Foundations",desc:"Plan and build distinctive company websites with truthful copy, subject-led visuals, restrained motion, and a real finish gate.",tags:"taste frontend website landing page copy visual direction responsive quality"}
+    {name:"Intentional Design",slug:"intentional-design",group:"foundation",label:"Foundations",desc:"Keep every design and implementation decision tied to the goal, then verify the result.",tags:"intentional design ux responsive validation quality"},
+    {name:"Taste Frontend Design",slug:"design-taste-frontend",group:"foundation",label:"Foundations",desc:"Plan and build distinctive company websites with truthful copy, subject-led visuals, restrained motion, and a real finish gate.",tags:"taste frontend website landing page copy visual direction responsive quality"}
   ];
 
   const bundles = [
