@@ -1,0 +1,36 @@
+name: Extract reorganized project archive
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - .github/workflows/extract-reorganized.yml
+
+permissions:
+  contents: write
+
+jobs:
+  extract:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          ref: main
+      - name: Extract archive into repository root
+        run: |
+          test -f 3Design-reorganized.zip
+          unzip -oq 3Design-reorganized.zip -d .
+          rm .github/workflows/extract-reorganized.yml
+      - name: Commit extracted files
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          if git diff --cached --quiet; then
+            echo "No extracted changes to commit."
+          else
+            git commit -m "Extract reorganized 3Design project"
+            git push origin HEAD:main
+          fi
