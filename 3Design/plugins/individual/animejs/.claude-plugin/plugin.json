@@ -1,0 +1,29 @@
+{
+  "name": "animejs",
+  "displayName": "Anime.js",
+  "version": "1.0.0",
+  "description": "Versatile JavaScript animation engine for DOM, CSS, SVG, and JavaScript objects. Use when creating timeline-based animations, stagger effects, SVG morphing, keyframe sequences, or complex choreographed animations. Triggers on tasks involving Anime.js, timeline animations, staggered sequences, SVG path animations, morphing, or multi-step animation choreography. Alternative to GSAP for SVG-heavy animations and React-independent projects.",
+  "author": {
+    "name": "3Design",
+    "url": "https://github.com/johnr1sh/3design"
+  },
+  "repository": "https://github.com/johnr1sh/3design",
+  "homepage": "https://github.com/johnr1sh/3design/tree/main/plugins/individual/animejs",
+  "keywords": [
+    "animejs",
+    "timeline",
+    "svg",
+    "animation"
+  ],
+  "metadata": {
+    "category": "animation"
+  },
+  "skills": "./skills/",
+  "commands": [
+    "./commands/animation_generator.md",
+    "./commands/timeline_builder.md"
+  ],
+  "agents": [
+    "./agents/animejs-choreographer.md"
+  ]
+}

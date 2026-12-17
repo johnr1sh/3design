@@ -1,0 +1,29 @@
+{
+  "name": "locomotive-scroll",
+  "displayName": "Locomotive Scroll",
+  "version": "1.0.0",
+  "description": "Comprehensive skill for Locomotive Scroll smooth scrolling library with parallax effects, viewport detection, and scroll-driven animations. Use this skill when implementing smooth scrolling experiences, creating parallax effects, building scroll-triggered animations, or developing immersive scrolling websites. Triggers on tasks involving Locomotive Scroll, smooth scrolling, parallax, scroll detection, scroll events, sticky elements, horizontal scrolling, or GSAP ScrollTrigger integration. Integrates with GSAP for advanced scroll-driven animations.",
+  "author": {
+    "name": "3Design",
+    "url": "https://github.com/johnr1sh/3design"
+  },
+  "repository": "https://github.com/johnr1sh/3design",
+  "homepage": "https://github.com/johnr1sh/3design/tree/main/plugins/individual/locomotive-scroll",
+  "keywords": [
+    "locomotive",
+    "smooth-scroll",
+    "parallax",
+    "scroll"
+  ],
+  "metadata": {
+    "category": "scroll"
+  },
+  "skills": "./skills/",
+  "commands": [
+    "./commands/generate_config.md",
+    "./commands/integration_helper.md"
+  ],
+  "agents": [
+    "./agents/locomotive-scroll-specialist.md"
+  ]
+}
