@@ -1,6 +1,6 @@
 # Factory Droids - Frontend Specialist Subagents
 
-23 comprehensive Factory AI droids converted from Claude skills for specialized frontend development tasks.
+24 comprehensive Factory AI droids converted from Claude skills for specialized frontend development tasks.
 
 ## How to Use Droids
 
@@ -72,7 +72,7 @@ Or let the parent droid delegate automatically when it recognizes specialized ne
   Scroll-triggered entrance animations with vanilla JS, React, Vue implementations.
 
 - **modern-web-design** - Design patterns | Tools: Research | ~390 lines
-- **intentional-design** - Goal-driven interface decisions, responsive precision, interaction quality, and validation | Tools: Research  
+- **intentional-design** - Goal-driven interface decisions, responsive precision, interaction quality, and validation | Tools: Research  \n- **design-taste-frontend** - Business-first landing pages, truthful copy, visual direction, and finish-gate validation | Tools: Code Gen + Research  
   CSS patterns for glassmorphism, neumorphism, dark mode, responsive layouts.
 
 ### 3D Authoring Specialists (4 droids)
@@ -105,8 +105,8 @@ Droids: locomotive-scroll, barba-js, blender-web-pipeline, substance-3d-texturin
 
 ## Conversion Stats
 
-- **Source**: 23 Claude skills (~17,942 lines SKILL.md + references)
-- **Output**: 22 Factory droids (8,465 lines total)
+- **Source**: 24 Claude skills (~17,942 lines SKILL.md + references)
+- **Output**: 23 Factory droids (8,465 lines total)
 - **Compression**: ~70% reduction while preserving essential knowledge
 - **Average**: ~385 lines per droid (target: ≤500 lines)
 - **Format**: AI-optimized (dense tables, compact code, minimal prose)

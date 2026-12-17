@@ -52,8 +52,8 @@ BUNDLES = {
     },
     "meta-skills": {
         "title": "Meta Skills",
-        "description": "Integration patterns and modern web design guidelines for building cohesive 3D/animation experiences",
-        "skills": ["web3d-integration-patterns", "modern-web-design"],
+        "description": "Integration architecture, intentional interface design, modern web design, and taste-led website direction",
+        "skills": ["web3d-integration-patterns", "modern-web-design", "intentional-design", "design-taste-frontend"],
         "category": "bundle",
         "tags": ["bundle", "meta", "integration", "design", "patterns"]
     }

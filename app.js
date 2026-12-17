@@ -25,7 +25,7 @@
     {name:"Substance 3D",slug:"substance-3d-texturing",group:"authoring",label:"3D authoring",desc:"Create production-ready PBR materials and optimize textures for real-time 3D.",tags:"substance painter pbr materials texturing"},
     {name:"Modern Web Design",slug:"modern-web-design",group:"foundation",label:"Foundations",desc:"Make informed decisions about interface systems, accessibility, performance, and visual patterns.",tags:"design ui ux accessibility performance"},
     {name:"Web3D Integration Patterns",slug:"web3d-integration-patterns",group:"foundation",label:"Foundations",desc:"Connect 3D engines and motion systems with sound architecture and performance trade-offs.",tags:"web3d integration architecture three gsap"},
-    {name:"Intentional Design",slug:"intentional-design",group:"foundation",label:"Foundations",desc:"Keep every design and implementation decision tied to the goal, then verify the result.",tags:"intentional design ux responsive validation quality"}
+    {name:"Intentional Design",slug:"intentional-design",group:"foundation",label:"Foundations",desc:"Keep every design and implementation decision tied to the goal, then verify the result.",tags:"intentional design ux responsive validation quality"},\n    {name:"Taste Frontend Design",slug:"design-taste-frontend",group:"foundation",label:"Foundations",desc:"Plan and build distinctive company websites with truthful copy, subject-led visuals, restrained motion, and a real finish gate.",tags:"taste frontend website landing page copy visual direction responsive quality"}
   ];
 
   const bundles = [
@@ -33,7 +33,7 @@
     {name:"Extended 3D & Scroll",slug:"extended-3d-scroll",desc:"For spatial experiences, interactive graphics, and connected page journeys.",count:"06 skills",items:["A-Frame WebXR","Lightweight 3D Effects","PlayCanvas","PixiJS 2D","Locomotive Scroll","Barba.js"]},
     {name:"Animation & Components",slug:"animation-components",desc:"Build expressive interfaces from motion systems and reusable components.",count:"05 skills",items:["React Spring","Animated Component Libraries","Scroll Reveal Libraries","Anime.js","Lottie"]},
     {name:"3D Authoring & Motion",slug:"authoring-motion",desc:"Take an asset from creation and material work to an interactive web scene.",count:"04 skills",items:["Blender Web Pipeline","Spline","Rive","Substance 3D"]},
-    {name:"Meta Skills",slug:"meta-skills",desc:"Make the bigger decisions: integration, design direction, and quality.",count:"03 skills",items:["Web3D Integration Patterns","Modern Web Design","Intentional Design"]}
+    {name:"Meta Skills",slug:"meta-skills",desc:"Make the bigger decisions: integration, design direction, and quality.",count:"04 skills",items:["Web3D Integration Patterns","Modern Web Design","Intentional Design","Taste Frontend Design"]}
   ];
 
   const grid = document.getElementById("skill-grid");
@@ -52,7 +52,7 @@
     const source = "https://github.com/johnr1sh/3design/blob/main/.claude/skills/" + skill.slug + "/SKILL.md";
     const command = "/plugin install " + skill.slug + "@3design";
     return `<article class="skill-card" data-reveal>
-      <div class="skill-card-top"><span>${escapeHtml(skill.label)}</span><span class="skill-number">${String(skills.indexOf(skill) + 1).padStart(2,"0")} / 23</span></div>
+      <div class="skill-card-top"><span>${escapeHtml(skill.label)}</span><span class="skill-number">${String(skills.indexOf(skill) + 1).padStart(2,"0")} / ${skills.length}</span></div>
       <h3>${escapeHtml(skill.name)}</h3>
       <p>${escapeHtml(skill.desc)}</p>
       <div class="skill-card-bottom">

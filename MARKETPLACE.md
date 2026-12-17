@@ -1,6 +1,6 @@
 # Plugin catalog
 
-3Design is a Claude Code marketplace for web-based 3D, animation, interaction, and interface design. The catalog contains **23 individual plugins** and **5 bundles**.
+3Design is a Claude Code marketplace for web-based 3D, animation, interaction, and interface design. The catalog contains **24 individual plugins** and **5 bundles**.
 
 ## Install
 
@@ -67,7 +67,7 @@ The marketplace name is `3design`. After installing, Claude Code keeps the plugi
 |---|---|
 | `web3d-integration-patterns` | Architecture patterns for combining 3D and animation libraries. |
 | `modern-web-design` | Interface patterns, responsive design, accessibility, and visual systems. |
-| `intentional-design` | Goal-driven design decisions, purposeful UI, pixel-aware responsive execution, functional interactions, and validation. |
+| `intentional-design` | Goal-driven design decisions, purposeful UI, pixel-aware responsive execution, functional interactions, and validation. |\n| `design-taste-frontend` | Business-first website direction, screen planning, truthful copy, visual proof, restrained motion, and launch validation. |
 
 ## Bundles
 
@@ -79,7 +79,7 @@ Bundles package related skills, commands, and specialist agents together. Choose
 | `extended-3d-scroll` | A-Frame, lightweight 3D effects, PlayCanvas, PixiJS, Locomotive Scroll, Barba.js | Immersive graphics, scrolling experiences, and page transitions. |
 | `animation-components` | React Spring, animated components, scroll reveals, Anime.js, Lottie | Motion systems and animated user interfaces. |
 | `authoring-motion` | Blender, Spline, Rive, Substance 3D | 3D asset creation, texturing, and interactive motion pipelines. |
-| `meta-skills` | Web3D integration patterns, modern web design, intentional design | Technical direction and cross-library design decisions. |
+| `meta-skills` | Web3D integration patterns, modern web design, intentional design, and Taste Frontend Design | Technical direction and cross-library design decisions. |
 
 ## Commands and agents
 
