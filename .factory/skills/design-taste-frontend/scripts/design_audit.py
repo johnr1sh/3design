@@ -38,6 +38,7 @@ class PageParser(HTMLParser):
         self.scripts: list[dict[str, str | None]] = []
         self.semantic: set[str] = set()
         self.labels_for: set[str] = set()
+        self.label_depth = 0
         self.skip_link = False
         self.title_text = ""
         self._title_open = False
@@ -46,6 +47,8 @@ class PageParser(HTMLParser):
 
     def handle_starttag(self, tag: str, attrs: list[tuple[str, str | None]]) -> None:
         attr = dict(attrs)
+        if tag == "label":
+            self.label_depth += 1
         if tag == "html":
             self.html_attrs = attr
         if tag in {"header", "nav", "main", "footer", "article", "section"}:
@@ -61,7 +64,10 @@ class PageParser(HTMLParser):
         if tag == "img":
             self.images.append(attr)
         if tag in {"input", "select", "textarea"} and (attr.get("type") or "").lower() != "hidden":
-            self.fields.append(attr)
+            field = dict(attr)
+            if self.label_depth:
+                field["_wrapped_label"] = "true"
+            self.fields.append(field)
         if tag == "label" and attr.get("for"):
             self.labels_for.add(str(attr["for"]))
         if tag == "title":
@@ -86,6 +92,8 @@ class PageParser(HTMLParser):
             capture["text"].append(data)
 
     def handle_endtag(self, tag: str) -> None:
+        if tag == "label" and self.label_depth:
+            self.label_depth -= 1
         if tag == "title" and self._title_open:
             self.title_text = " ".join("".join(self._title_parts).split())
             self._title_open = False
@@ -179,7 +187,9 @@ class Auditor:
             if (field.get("type") or "").lower() in {"submit", "button", "reset"}:
                 continue
             named = bool(field.get("aria-label") or field.get("aria-labelledby"))
-            labelled = bool(field.get("id") and field.get("id") in page.labels_for)
+            labelled = field.get("_wrapped_label") == "true" or bool(
+                field.get("id") and field.get("id") in page.labels_for
+            )
             if not (named or labelled):
                 self.issue("Form control %d has no associated label or accessible name." % index)
 
